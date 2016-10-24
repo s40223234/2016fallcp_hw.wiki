@@ -15,6 +15,7 @@ ctrl+i(intert)=create 節點
 ---------------
 cmd :
 pip install markdown
+
 pip install palican
 ---------------
 語言用法 : 
