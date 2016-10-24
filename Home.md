@@ -21,6 +21,7 @@ pip install palican
 
 ---------------
 語言用法 : 
+
 for i in range(1,50,2) :
               (起始值，尾數，增量)
 
