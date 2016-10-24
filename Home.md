@@ -31,6 +31,7 @@ for i in range(1,50,2) :
 
 ---------------
 10/24上課內容(Week 7) : 
+
 data3 = open("w6_group.txt").read()
 
 group = data3.splitlines()
