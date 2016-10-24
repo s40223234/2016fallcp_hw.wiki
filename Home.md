@@ -17,6 +17,12 @@ cmd :
 
 cd XXXXXXXX
 
+git add.
+
+git commit
+
+git push
+
 git clone XXXXXXXXXXXXXX
 
 git clone XXXXXXXXXXXXXX 後面加OOO 就是把這東西放到OOO的子目錄下面
