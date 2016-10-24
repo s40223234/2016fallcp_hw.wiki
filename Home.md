@@ -1,6 +1,9 @@
 ctrl+u=up line
+
 ctrl+d=down
+
 ctrl+r=right
+
 ctrl+l=left
 
 ctrl+b=python 程式
