@@ -23,6 +23,7 @@ pip install palican
 語言用法 : 
 for i in range(1,50,2) :
               (起始值，尾數，增量)
+
 ---------------
 10/24上課內容 : 
 data3 = open("w6_group.txt").read()
