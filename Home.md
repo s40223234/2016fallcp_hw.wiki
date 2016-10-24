@@ -13,7 +13,8 @@ ctrl+b=python 程式
 ctrl+i(intert)=create 節點
 
 ---------------
-cmd :
+cmd : 
+
 pip install markdown
 
 pip install palican
