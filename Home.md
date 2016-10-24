@@ -15,6 +15,10 @@ ctrl+i(intert)=create 節點
 ---------------
 cmd : 
 
+cd XXXXXXXX
+
+git clone XXXXXXXXXXXXXX
+
 pip install markdown
 
 pip install palican
