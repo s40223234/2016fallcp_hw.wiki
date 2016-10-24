@@ -1,5 +1,4 @@
-ctrl+u=up line
-ctrl+d=down
+ctrl+u=up linectrl+d=down
 ctrl+r=right
 ctrl+l=left
 
