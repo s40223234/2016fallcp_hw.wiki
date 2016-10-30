@@ -49,6 +49,11 @@ for i in range(1,50,2) :
 
 這是虎尾科大機械設計工程的vimeo : https://vimeo.com/user24079973
 
+
+---------------
+#10/17上課內容(Week 6) : 
+課程投影片 : https://mdecourse.github.io/2016fallcpa/#/
+
 ---------------
 #10/24上課內容(Week 7) : 
 
