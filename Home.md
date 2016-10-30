@@ -46,6 +46,7 @@ for i in range(1,50,2) :
 
 #9/26上課內容(Week 3) : 
 這是ShareX : https://getsharex.com/#
+
 這是虎尾科大機械設計工程的vimeo : https://vimeo.com/user24079973
 
 ---------------
