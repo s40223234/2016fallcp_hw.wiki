@@ -44,7 +44,7 @@ for i in range(1,50,2) :
 ---------------
 
 #9/19上課內容(Week 2) : 
-這是在網頁上show出學號 : https://s40223234.github.io/
+這是在網頁上show出學號 : [AA](https://s40223234.github.io/)
 
 ---------------
 
