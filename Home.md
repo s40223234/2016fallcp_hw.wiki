@@ -65,6 +65,7 @@ for i in range(1,50,2) :
 ---------------
 #10/17上課內容(Week 7) : 
 課程投影片 : https://mdecourse.github.io/2016fallcpa/#/
+CADLab : http://cadlab.mde.tw/post/index.html
 
 ---------------
 #10/24上課內容(Week 8) : 
