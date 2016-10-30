@@ -39,23 +39,31 @@ for i in range(1,50,2) :
 
 ---------------
 
-#9/19上課內容(Week 2) : 
+#9/19上課內容(Week 3) : 
 這是在網頁上show出學號 : https://s40223234.github.io/
 
 ---------------
 
-#9/26上課內容(Week 3) : 
+#9/26上課內容(Week 4) : 
 這是ShareX : https://getsharex.com/#
 
 這是虎尾科大機械設計工程的vimeo : https://vimeo.com/user24079973
 
+---------------
+
+#10/3上課內容(Week 5) :
+Vimeo : https://vimeo.com/185280477
+
+      : https://vimeo.com/185284719
+
+      : https://vimeo.com/185288724
 
 ---------------
-#10/17上課內容(Week 6) : 
+#10/17上課內容(Week 7) : 
 課程投影片 : https://mdecourse.github.io/2016fallcpa/#/
 
 ---------------
-#10/24上課內容(Week 7) : 
+#10/24上課內容(Week 8) : 
 
 data3 = open("w6_group.txt").read()
 
