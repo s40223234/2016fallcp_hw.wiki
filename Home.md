@@ -25,7 +25,11 @@ git push
 
 git clone XXXXXXXXXXXXXX
 
-git clone XXXXXXXXXXXXXX 後面加OOO 就是把這東西放到OOO的子目錄下面
+git clone XXXXXXXXXXXXXX 後面加OOO 就是把這東西放到OOO的子目錄下
+
+git branch 看現在是在哪個branch
+
+git checkout XXXXXXX  把資料遷到XXXXXX
 
 pip install markdown
 
