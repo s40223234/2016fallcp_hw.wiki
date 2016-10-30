@@ -38,7 +38,7 @@ for i in range(1,50,2) :
               (起始值，尾數，增量)
 
 ---------------
-10/24上課內容(Week 7) : 
+#10/24上課內容(Week 7) : 
 
 data3 = open("w6_group.txt").read()
 
