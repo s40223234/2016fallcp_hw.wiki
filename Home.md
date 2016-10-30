@@ -54,9 +54,9 @@ for i in range(1,50,2) :
 #10/3上課內容(Week 5) :
 Vimeo : https://vimeo.com/185280477
 
-      : https://vimeo.com/185284719
+Vimeo : https://vimeo.com/185284719
 
-      : https://vimeo.com/185288724
+Vimeo : https://vimeo.com/185288724
 
 ---------------
 #10/17上課內容(Week 7) : 
