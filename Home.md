@@ -15,7 +15,7 @@ ctrl+i(intert)=create 節點
 ---------------
 cmd : 
 
-cd XXXXXXXX
+cd XXXXXX
 
 git add.
 
@@ -23,9 +23,9 @@ git commit -m "    "
 
 git push
 
-git clone XXXXXXXXXXXXXX
+git clone XXXXXXXXXXXX
 
-git clone XXXXXXXXXXXXXX 後面加OOO 就是把這東西放到OOO的子目錄下
+git clone XXXXXXXXXXXX 後面加OOO 就是把這東西放到OOO的子目錄下
 
 git branch 看現在是在哪個branch
 
