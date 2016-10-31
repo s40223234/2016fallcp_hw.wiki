@@ -124,8 +124,6 @@ for i in registered :
 
 #10/31上課內容(Week 8) : 
 
-個人網誌 : file:///C:/Users/ASUS/Desktop/2016kmolspring/data/tmp/2016fallcp_hw/index.html#/
-
 data2 = open("w6_group.txt").read()
 
 #print(data2)
