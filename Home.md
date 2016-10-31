@@ -2,11 +2,11 @@ Leo 用法 :
 
 ctrl+u=up line
 
-ctrl+d=down
+ctrl+d=down line
 
-ctrl+r=right
+ctrl+r=right line
 
-ctrl+l=left
+ctrl+l=left line
 
 ctrl+b=python 程式
 
