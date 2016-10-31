@@ -32,7 +32,6 @@ git branch 看現在是在哪個branch
 git checkout XXXXXXX  把資料遷到XXXXXX
 
 pip install markdown
-
 pip install palican
 
 ---------------
