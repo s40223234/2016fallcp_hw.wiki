@@ -32,6 +32,7 @@ git branch 看現在是在哪個branch
 git checkout XXXXXXX  把資料遷到XXXXXX
 
 pip install markdown
+
 pip install palican
 
 ---------------
@@ -45,10 +46,15 @@ for i in range(1,50,2) :
 投影片快捷鍵
 
 * 利用箭頭上下前後換頁
+
 * 按 f 鍵進入全螢幕模式 (full screen)
+
 * 按 s 鍵可以顯示投影片筆記 (show)
+
 * 按 o 鍵可以切換單張或全域檢視 (overview)
+
 * 按 b 或 . 鍵可以切換螢幕黑屏 (black)
+
 * 按 Esc 可以退出全螢幕或全域檢視 (Escape)
 
 ---------------
