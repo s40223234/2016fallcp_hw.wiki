@@ -59,14 +59,18 @@ for i in range(1,50,2) :
 * 按 Esc 可以退出全螢幕或全域檢視 (Escape)
 
 ---------------
-leo editor是一個編輯器是用python所寫的，這個編輯器是可以用樹狀架構來編輯，樹狀架構可以安排重屬關係，也可以幫資料分門別類。
+
 通識是機械設計工程師養分。
+
 ---------------
 
 leo editor 以程式方法管理資料，有從屬關係狀架構
 網誌 
-web blog
-category
-tag
-search
-date
+Web blog = Webolg ( WWW → browser )
+ category
+ tag
+ search
+ date
+pelican markdown html
+
+---------------
