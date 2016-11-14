@@ -63,3 +63,10 @@ leo editor是一個編輯器是用python所寫的，這個編輯器是可以用�
 通識是機械設計工程師養分。
 ---------------
 
+leo editor 以程式方法管理資料，有從屬關係狀架構
+網誌 
+web blog
+category
+tag
+search
+date
