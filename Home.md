@@ -82,3 +82,9 @@ Web blog = Webolg ( WWW → browser )
 pelican markdown html
 
 ---------------
+
+11/21上課
+
+python per
+
+電子書 : python for everybody pdf
