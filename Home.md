@@ -64,13 +64,21 @@ for i in range(1,50,2) :
 
 ---------------
 
+11/14上課
+
 leo editor 以程式方法管理資料，有從屬關係狀架構
 網誌 
+
 Web blog = Webolg ( WWW → browser )
+
  category
+
  tag
+
  search
+
  date
+
 pelican markdown html
 
 ---------------
