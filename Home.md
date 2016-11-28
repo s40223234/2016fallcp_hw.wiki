@@ -23,6 +23,8 @@ git commit -m "    "
 
 git push
 
+git pull 由於要上傳的檔案與github上的檔案相差超過一個版次，使用git pull
+
 git clone XXXXXXXXXXXX
 
 git clone XXXXXXXXXXXX 後面加OOO 就是把這東西放到OOO的子目錄下
